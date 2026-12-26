@@ -335,6 +335,294 @@ html.js-chapters .chapter:not(.hero):before{transform:translateX(-50%) scaleX(1)
 .scroll-cue-line:after{animation:none!important;transform:translateY(14px)}
 }
 
+
+/* ===== v5 full-screen chapters + treatments reveal ===== */
+.chapter:not(.hero){min-height:100vh;min-height:100svh}
+.chapter:not(.hero) > .chapter-stage{flex:1 1 auto;min-height:0}
+.chapter:not(.hero) > .chapter-stage > .wrap{flex:1 1 auto}
+#first-visit > .chapter-stage > .wrap,#treatments > .chapter-stage > .wrap{display:flex;flex-direction:column;justify-content:space-between;gap:clamp(14px,2.4svh,36px)}
+#studio > .chapter-stage{justify-content:space-evenly;justify-content:safe space-evenly;gap:clamp(18px,3.5svh,48px)}
+#studio > .chapter-stage > .trust-grid{flex:0 1 auto}
+.chapter-intro{margin-bottom:0}
+#studio > .chapter-stage > .trust-grid{flex:1 1 auto}
+.trust-grid article{display:flex;flex-direction:column;justify-content:flex-end}
+
+/* 02 Privacy */
+#studio .chapter-title{font-size:clamp(2.5rem,6.4vw,4.6rem);line-height:1.02}
+#studio .chapter-sub{font-size:clamp(1.02rem,1.4vw,1.2rem)}
+
+/* 03 First-timer */
+#first-visit .section-head h2{font-size:clamp(2.3rem,5.6vw,4rem);line-height:1.04}
+#first-visit .guide-panel{display:flex;flex-direction:column;justify-content:center}
+#first-visit .guide-panel[hidden]{display:none}
+
+/* 04 Soignee */
+#soignee > .chapter-stage > .soignee-card{flex:1 1 auto;position:relative;overflow:hidden;align-items:stretch;padding:clamp(24px,4vw,56px);gap:clamp(20px,3vw,48px);background:radial-gradient(120% 90% at 100% 0%,rgba(196,165,116,.16),transparent 55%),linear-gradient(160deg,rgba(196,165,116,.07),transparent 45%),var(--espresso)}
+#soignee .soignee-card > div:first-child{display:flex;flex-direction:column;justify-content:center}
+#soignee .soignee-card h2{font-size:clamp(2.4rem,5.4vw,4.4rem);line-height:1.02;margin:0 0 18px}
+#soignee .soignee-card p{font-size:clamp(1rem,1.25vw,1.15rem);line-height:1.6}
+#soignee .soignee-actions{align-self:end;align-items:center}
+.soignee-visual{position:relative;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:clamp(22px,3vw,40px);border-radius:18px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(196,165,116,.10),rgba(196,165,116,.02));overflow:hidden}
+.soignee-visual .sv-mark{position:absolute;right:-6px;top:-34px;font-family:var(--font-serif);font-style:italic;font-size:clamp(9rem,16vw,15rem);line-height:1;color:rgba(196,165,116,.10);pointer-events:none}
+.soignee-visual .sv-kicker{margin:0;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--brass)}
+.soignee-visual .sv-title{margin:0 0 8px;font-family:var(--font-serif);font-size:clamp(2.2rem,3.6vw,3.4rem);line-height:1;color:var(--cream)}
+.soignee-visual .sv-title em{font-style:italic;color:var(--brass)}
+.soignee-visual .sv-list{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.soignee-visual .sv-list li{display:flex;align-items:baseline;gap:14px;padding:12px 0;border-top:1px solid rgba(196,165,116,.18);font-family:var(--font-serif);font-size:clamp(1.25rem,1.8vw,1.6rem);color:var(--cream)}
+.soignee-visual .sv-list li span{font-family:var(--font-sans);font-size:.72rem;letter-spacing:.18em;color:var(--brass)}
+.soignee-visual .sv-foot{margin:6px 0 0;font-size:.86rem;letter-spacing:.06em;color:var(--stone)}
+
+/* 05 Visit */
+#visit-chapter .visit-grid{align-items:stretch}
+#visit-chapter .visit-grid > div:first-child{display:flex;flex-direction:column;justify-content:center}
+#visit-chapter .map-frame{display:flex;min-height:260px}
+#visit-chapter .map-frame iframe{flex:1;min-height:260px}
+#visit h2{font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.04}
+
+/* 06 Treatments */
+#treatments .treat-wrap{align-items:stretch}
+.treat-overview-spacer{display:none}
+#treatments .section-head{margin-bottom:0;max-width:46rem}
+#treatments .section-head h2{font-size:clamp(2.4rem,5.8vw,4.4rem);line-height:1.02}
+.treat-highlights{display:grid;gap:14px}
+.treat-highlight{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:clamp(18px,2.4vw,30px);border-radius:18px;border:1px solid rgba(196,165,116,.20);background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012));overflow:hidden;min-height:150px}
+.treat-highlight:before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,var(--brass),rgba(196,165,116,0))}
+.treat-highlight.is-feature{border-color:var(--line-strong);background:linear-gradient(160deg,rgba(196,165,116,.16),rgba(196,165,116,.03))}
+.treat-highlight .th-kicker{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass)}
+.treat-highlight .th-name{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.35rem,2vw,1.8rem);line-height:1.12;color:var(--cream)}
+.treat-highlight .th-price{font-family:var(--font-serif);font-size:clamp(1.8rem,3vw,2.6rem);line-height:1;color:var(--brass)}
+.treat-cta-row{display:flex;justify-content:center}
+.treat-toggle{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 30px;font-size:1.02rem;letter-spacing:.04em;border-radius:999px;box-shadow:0 10px 34px rgba(196,165,116,.22)}
+.treat-toggle[hidden]{display:none}
+.treat-toggle-icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.treat-toggle[aria-expanded="true"] .treat-toggle-icon{transform:rotate(180deg)}
+.treatment-options{scroll-margin-top:calc(var(--header-h) + 12px)}
+html.js-treat .treatment-options{display:none}
+html.js-treat .treatment-options.is-open{display:block;animation:treatOpen .7s cubic-bezier(.16,1,.3,1) both}
+@keyframes treatOpen{from{opacity:0;transform:translate3d(0,28px,0)}to{opacity:1;transform:none}}
+.treat-options-head{margin:8px 0 18px;padding-top:26px;border-top:1px solid rgba(196,165,116,.22)}
+.treat-options-head p{margin:0;color:var(--stone)}
+.treat-options-head .eyebrow{margin-bottom:6px}
+html.js-treat #treatments.is-expanded{scroll-snap-align:none}
+.site-footer{scroll-snap-align:none}
+
+/* cascade for new overview items */
+html.js-chapters .is-revealed .treat-options-head{opacity:1}
+
+@media(min-width:760px){
+.treat-highlights{grid-template-columns:repeat(3,1fr)}
+#soignee .soignee-card{grid-template-columns:1.1fr .9fr;grid-template-rows:1fr auto}
+#soignee .soignee-card > div:first-child{grid-row:1 / span 2}
+#soignee .soignee-visual{grid-column:2;grid-row:1;align-self:stretch}
+#soignee .soignee-actions{grid-column:2;grid-row:2;justify-content:flex-start}
+#first-visit > .chapter-stage > .wrap{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);grid-template-rows:auto auto auto 1fr;column-gap:clamp(32px,5vw,72px);row-gap:18px;align-content:stretch}
+#first-visit .wrap > .chapter-label{grid-column:1;grid-row:1;align-self:end;margin-bottom:0}
+#first-visit .wrap > .section-head{grid-column:1;grid-row:2;margin-bottom:0}
+#first-visit .wrap > .guide-tabs{grid-column:1;grid-row:3;align-self:start}
+#first-visit .wrap > .guide-panel{grid-column:2;grid-row:1 / span 4;align-self:stretch}
+#first-visit .guide-panel{padding:clamp(22px,2.6vw,36px)}
+#first-visit .check-list label{padding:14px 16px}
+#studio .trust-grid article{padding:28px 24px}
+#studio .trust-grid h3{font-size:1.35rem}
+#studio .trust-grid p{font-size:1.02rem}
+#studio .trust-grid .trust-num{font-size:2.2rem;margin-bottom:auto;padding-bottom:28px}
+#visit-chapter .visit-grid{grid-template-columns:1fr 1fr}
+}
+@media(min-width:760px) and (min-height:700px){
+#studio .trust-grid article{min-height:clamp(220px,34svh,320px)}
+.treat-highlight{min-height:clamp(200px,32svh,300px)}
+}
+
+@media(max-width:759px){
+.trust-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+.trust-grid article{padding:14px 14px 16px;justify-content:flex-start}
+.trust-grid article h3{font-size:1.08rem;margin:0 0 6px}
+.trust-grid p{font-size:.86rem;line-height:1.4}
+.trust-grid .trust-num{margin-bottom:auto;padding-bottom:14px;font-size:1.35rem}
+#studio .chapter-title{font-size:2.35rem}
+#studio > .chapter-stage > .trust-grid{align-content:stretch}
+#first-visit .section-head h2{font-size:2.15rem}
+#first-visit .section-head p:not(.eyebrow){font-size:.95rem}
+#first-visit .guide-panel{padding:16px}
+#first-visit .check-list[data-checklist="prep"] label{padding:10px 12px}
+#soignee .soignee-card{display:flex;flex-direction:column;justify-content:space-between;padding:22px 20px;gap:16px}
+#soignee .soignee-card h2{font-size:2.25rem;margin-bottom:12px}
+#soignee .soignee-card p{font-size:.95rem;line-height:1.5}
+.soignee-visual{flex:1 1 auto;padding:18px 18px;gap:6px}
+.soignee-visual .sv-title{font-size:2rem}
+.soignee-visual .sv-list li{padding:9px 0;font-size:1.25rem}
+#soignee .soignee-actions{align-self:stretch}
+#soignee .soignee-actions .btn{flex:1 1 auto;justify-content:center}
+#visit-chapter .visit-grid{gap:16px}
+#visit h2{font-size:2.05rem}
+#visit-chapter .visit-list{gap:8px;margin-bottom:14px}
+#visit-chapter .visit-list li{padding-bottom:8px}
+#visit-chapter .map-frame,#visit-chapter .map-frame iframe{min-height:240px}
+.treat-highlights{gap:10px}
+.treat-highlight{min-height:0;flex-direction:row;align-items:center;justify-content:space-between;gap:14px;padding:14px 16px;display:grid;grid-template-columns:1fr auto}
+.treat-highlight .th-kicker{grid-column:1;grid-row:1}
+.treat-highlight .th-name{grid-column:1;grid-row:2;font-size:1.25rem}
+.treat-highlight .th-price{grid-column:2;grid-row:1 / span 2;align-self:center;font-size:1.7rem;white-space:nowrap}
+.treat-toggle{width:100%;justify-content:center}
+#treatments .section-head h2{font-size:2.3rem}
+#treatments .section-head p{font-size:.95rem}
+}
+@media(prefers-reduced-motion:reduce){
+html.js-treat .treatment-options.is-open{animation:none}
+}
+
+/* v5 fit tuning */
+@media(min-width:760px){
+#studio .trust-grid article{min-height:clamp(200px,30svh,270px)}
+#visit-chapter .visit-list{gap:8px;margin-bottom:14px}
+#visit-chapter .visit-list li{padding-bottom:8px}
+#visit-chapter .visit-grid > div:first-child{justify-content:flex-start}
+#visit-chapter .section{padding-top:28px;padding-bottom:28px}
+}
+@media(max-width:759px){
+.chapter:not(.hero){padding-top:calc(var(--header-h) + 10px);padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom) + 6px)}
+#studio > .chapter-stage{gap:18px}
+.trust-grid article{padding:12px 12px 12px}
+.trust-grid .trust-num{padding-bottom:8px}
+#studio .trust-grid article{min-height:0}
+#first-visit > .chapter-stage > .wrap{justify-content:flex-start;gap:12px}
+#first-visit .section-head h2{font-size:2rem;margin-bottom:6px}
+#first-visit .section-head p{margin-bottom:0}
+#first-visit .guide-tabs{gap:8px}
+#first-visit .guide-panel{padding:12px 14px;justify-content:flex-start}
+#first-visit .guide-intro{margin:0 0 6px;font-size:.92rem}
+#first-visit .prep-progress{margin:0 0 4px}
+#first-visit .check-list{gap:6px}
+#first-visit .check-list label{padding:8px 10px;font-size:.9rem;line-height:1.35}
+#first-visit .check-list[data-checklist="prep"] label{padding:7px 10px}
+#soignee > .chapter-stage > .soignee-card{gap:12px;padding:18px 16px}
+#soignee .soignee-card h2{font-size:2rem;margin-bottom:8px}
+#soignee .soignee-card p{font-size:.9rem;line-height:1.42;margin-bottom:.5rem}
+.soignee-visual{padding:14px 16px}
+.soignee-visual .sv-title{font-size:1.7rem;margin-bottom:2px}
+.soignee-visual .sv-list li{padding:6px 0;font-size:1.15rem}
+.soignee-visual .sv-foot{margin-top:2px}
+#soignee .soignee-actions{gap:8px}
+#soignee .soignee-actions .btn{min-height:42px}
+#treatments > .chapter-stage > .wrap{justify-content:flex-start;gap:14px}
+#treatments .section-head h2{font-size:2.1rem;margin-bottom:6px}
+#treatments .section-head p{font-size:.9rem;line-height:1.42}
+.treat-highlight{padding:10px 14px}
+.treat-highlight .th-name{font-size:1.15rem}
+.treat-highlight .th-price{font-size:1.5rem}
+.treat-highlights{gap:8px}
+.treat-toggle{min-height:50px}
+#visit-chapter .visit-list{gap:6px}
+#visit-chapter .visit-list li{padding-bottom:6px;font-size:.95rem}
+}
+
+/* v5: chapter height = viewport minus sticky header, so each chapter lands exactly in the visible area */
+.chapter:not(.hero){min-height:calc(100vh - var(--header-h) + 6px);min-height:calc(100svh - var(--header-h) + 6px)}
+@media(min-width:760px){
+#studio .trust-grid article{min-height:clamp(190px,27svh,240px)}
+#visit-chapter .visit-list{gap:6px;margin-bottom:12px}
+#visit-chapter .visit-list li{padding-bottom:6px}
+#visit-chapter .section,#visit.section{padding-top:22px;padding-bottom:22px}
+#visit h2{margin-bottom:10px}
+}
+@media(max-width:759px){
+#studio .trust-grid article{min-height:0}
+#studio .trust-grid{gap:8px}
+.trust-grid article{padding:10px 12px}
+#first-visit .section-head .eyebrow{margin-bottom:4px}
+#first-visit .check-list label{padding:6px 10px}
+#first-visit #guide-prep .check-list label{font-size:.88rem}
+#soignee .soignee-card p + p{margin-bottom:0}
+.soignee-visual .sv-list li{padding:5px 0}
+}
+
+/* v5 fit tuning 2 */
+@media(min-width:760px){
+#visit-chapter .visit-list{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:18px;row-gap:4px}
+#visit-chapter .visit-list li:nth-child(-n+4){grid-column:1 / -1}
+#visit-chapter .visit-list li{padding-bottom:6px}
+#visit-chapter .visit-list li span{overflow-wrap:anywhere}
+}
+@media(max-width:759px){
+#soignee .soignee-actions{order:2}
+#soignee .soignee-visual{order:3;flex:1 1 auto}
+#soignee .soignee-actions .btn{min-height:40px;padding-top:8px;padding-bottom:8px}
+#first-visit .section-head h2{font-size:1.85rem}
+#first-visit .guide-panel{padding:10px 12px}
+#first-visit .check-list[data-checklist="prep"] li:before{top:14px}
+#first-visit .check-list label{padding:5px 8px;gap:8px}
+#first-visit .check-list span{font-size:.86rem;line-height:1.32}
+#first-visit .guide-intro{font-size:.88rem}
+#first-visit > .chapter-stage > .wrap{gap:10px}
+#visit-chapter .visit-list{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:10px;row-gap:4px}
+#visit-chapter .visit-list li:nth-child(-n+4){grid-column:1 / -1}
+#visit-chapter .visit-list li span{font-size:.82rem;overflow-wrap:anywhere}
+}
+
+/* v5 fit tuning 3 */
+@media(min-width:760px){
+#visit-chapter .visit-list li:nth-child(n+5){grid-column:1 / -1;display:grid;grid-template-columns:170px 1fr;align-items:baseline;gap:12px}
+}
+@media(max-width:759px){
+#visit-chapter .visit-list{grid-template-columns:1fr}
+#visit-chapter .visit-list li span{font-size:.95rem}
+#first-visit .section-head > p:not(.eyebrow){display:none}
+#first-visit .chapter-label{margin-bottom:8px}
+#soignee .soignee-visual{padding:12px 14px}
+#soignee .soignee-visual .sv-title{font-size:1.45rem}
+#soignee .soignee-visual .sv-list li{padding:4px 0;font-size:1.05rem}
+#soignee .soignee-card{gap:10px;padding:16px 16px}
+}
+
+/* v5 fit tuning 4: mobile chapters fill one screen */
+@media(max-width:759px){
+#studio{justify-content:space-between}
+#studio > .trust-grid{flex:1 1 auto;align-content:stretch;margin-top:18px}
+#studio .trust-grid article{min-height:148px;justify-content:flex-end}
+#studio .trust-grid .trust-num{margin-bottom:auto}
+
+#first-visit .chapter-label{margin-bottom:4px}
+#first-visit .section-head{margin-bottom:0}
+#first-visit .guide-tabs{margin:0}
+#first-visit .guide-tab{padding:7px 12px;min-height:36px}
+#first-visit .guide-intro{display:none}
+#first-visit .prep-progress{margin-bottom:2px}
+#first-visit #guide-prep .check-list label{padding:4px 8px}
+#first-visit .check-list span{font-size:.84rem;line-height:1.28}
+#first-visit > .chapter-stage > .wrap, #first-visit > .wrap{gap:8px}
+
+#soignee .soignee-card{gap:8px;padding:14px 14px 12px}
+#soignee .soignee-card h2{font-size:1.8rem;margin-bottom:6px}
+#soignee .soignee-card p{font-size:.86rem;line-height:1.35;margin-bottom:.35rem}
+#soignee .soignee-visual{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:10px 12px;align-content:center}
+#soignee .soignee-visual .sv-mark{display:none}
+#soignee .soignee-visual .sv-kicker{grid-column:1 / -1;margin:0}
+#soignee .soignee-visual .sv-title{display:none}
+#soignee .soignee-visual .sv-list{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0}
+#soignee .soignee-visual .sv-list li{display:flex;flex-direction:column;gap:2px;padding:6px 4px;border:1px solid rgba(196,165,116,.22);border-radius:10px;font-size:.82rem;line-height:1.2}
+#soignee .soignee-visual .sv-foot{grid-column:1 / -1;margin:2px 0 0;font-size:.78rem}
+#soignee .soignee-actions .btn{min-height:38px;font-size:.9rem}
+
+#visit-chapter .section, #visit.section{padding-top:8px;padding-bottom:4px}
+#visit-chapter .chapter-label{margin-bottom:4px}
+#visit h2{font-size:1.7rem;margin-bottom:6px}
+#visit-chapter .visit-grid{gap:8px}
+#visit-chapter .visit-list{gap:2px;margin-bottom:6px}
+#visit-chapter .visit-list li{display:grid;grid-template-columns:108px 1fr;gap:6px;padding:3px 0;align-items:baseline}
+#visit-chapter .visit-list li strong{font-size:.68rem}
+#visit-chapter .visit-list li span{font-size:.86rem;line-height:1.28}
+#visit-chapter .hero-ctas{display:none}
+#visit-chapter .map-frame, #visit-chapter .map-frame iframe{min-height:148px;height:148px}
+}
+
+@media(max-width:759px){
+#studio > .trust-grid{margin-top:8px}
+#studio .trust-grid article{min-height:168px}
+#first-visit > .wrap{display:flex;flex-direction:column;flex:1 1 auto;min-height:0}
+#first-visit .guide-panel.is-active{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-evenly}
+#visit-chapter .map-frame, #visit-chapter .map-frame iframe{min-height:168px;height:168px}
+#visit-chapter .visit-list li{padding:2px 0}
+}
 </style>
     <script type="module">
 (function(){const o=document.createElement("link").relList;if(o&&o.supports&&o.supports("modulepreload"))return;for(const i of document.querySelectorAll('link[rel="modulepreload"]'))s(i);new MutationObserver(i=>{for(const r of i)if(r.type==="childList")for(const d of r.addedNodes)d.tagName==="LINK"&&d.rel==="modulepreload"&&s(d)}).observe(document,{childList:!0,subtree:!0});function a(i){const r={};return i.integrity&&(r.integrity=i.integrity),i.referrerPolicy&&(r.referrerPolicy=i.referrerPolicy),i.crossOrigin==="use-credentials"?r.credentials="include":i.crossOrigin==="anonymous"?r.credentials="omit":r.credentials="same-origin",r}function s(i){if(i.ep)return;i.ep=!0;const r=a(i);fetch(i.href,r)}})();const U="https://wa.me/447537180145",J="3 Victoria Mews, De Montfort Place, Leicester, LE1&nbsp;7GZ",D=[{id:"all",label:"All"},{id:"waxing",label:"Body Waxing"},{id:"intimate",label:"Intimate"},{id:"grooming",label:"Grooming"},{id:"skincare",label:"Skincare"},{id:"massage",label:"Massage"},{id:"vouchers",label:"Vouchers"}],f=[{id:"combo-back-upper",category:"waxing",name:"Back, Shoulder & Neck Wax + Upper Body Grooming",blurb:"A popular combination: wax the back, shoulders and neck, then precision-groom the upper body for a clean, finished look.",priceLabel:"£100",priceSoft:!1,tag:"Popular combo",featured:!0},{id:"wax-back",category:"waxing",name:"Back, Shoulders & Neck",blurb:"A smooth, clean, fuzz-free finish across the back, shoulders and neck.",priceLabel:"from £26",priceSoft:!0,tag:"Body waxing"},{id:"wax-chest",category:"waxing",name:"Chest & Stomach",blurb:"Clear the chest and stomach for a cleaner outline, with a fresh, even finish.",priceLabel:"from £26",priceSoft:!0,tag:"Body waxing"},{id:"wax-underarms",category:"waxing",name:"Underarms",blurb:"A tidy, comfortable underarm wax for everyday freshness.",priceLabel:"Price on enquiry",priceSoft:!0,tag:"Body waxing"},{id:"wax-legs",category:"waxing",name:"Legs",blurb:"Full or partial leg waxing for a smooth, low-maintenance finish.",priceLabel:"from £26",priceSoft:!0,tag:"Body waxing"},{id:"wax-full",category:"waxing",name:"Full Body",blurb:"Top-to-toe hair removal for a smooth, clean, fuzz-free result.",priceLabel:"Ask via WhatsApp",priceSoft:!0,tag:"Body waxing"},{id:"intimate-specialist",category:"intimate",name:"Specialist Male Intimate Waxing",blurb:"Private, comfortable and judgement-free intimate waxing in a studio designed for men.",priceLabel:"Ask via WhatsApp",priceSoft:!0,tag:"Intimate"},{id:"groom-body",category:"grooming",name:"Body Grooming (Manscaping)",blurb:"Precision clipper grooming for a neat, tidy finish without waxing, including harder-to-reach areas.",priceLabel:"from £20",priceSoft:!0,tag:"Grooming"},{id:"groom-upper",category:"grooming",name:"Upper Body Grooming",blurb:"Clipper grooming for the upper body when you want a tidy finish rather than a full wax.",priceLabel:"Ask via WhatsApp",priceSoft:!0,tag:"Grooming"},{id:"skin-facial",category:"skincare",name:"Luxurious Facial",blurb:"A refined facial to cleanse, refresh and look after male skin.",priceLabel:"Price on enquiry",priceSoft:!0,tag:"Skincare"},{id:"skin-butt",category:"skincare",name:"Butt Facial",blurb:"Targeted skincare for the buttocks, including rough or bumpy skin.",priceLabel:"Ask via WhatsApp",priceSoft:!0,tag:"Skincare"},{id:"skin-pedicure",category:"skincare",name:"Signature Men's Pedicure",blurb:"Trimming and shaping, cuticle tidy, foot exfoliation, hard skin reduction, a nourishing foot mask, relaxing foot massage and a moisturising finish.",priceLabel:"£55",priceSoft:!1,tag:"Skincare"},{id:"skin-back",category:"skincare",name:"Back Facial",blurb:"A specialist back facial for congested, uneven or blemish-prone skin.",priceLabel:"Ask via WhatsApp",priceSoft:!0,tag:"Skincare"},{id:"massage-tailored",category:"massage",name:"Tailored Male Massage",blurb:"A relaxing massage shaped around you after a short consultation.",priceLabel:"Consultation first",priceSoft:!0,tag:"Massage"},{id:"voucher-gift",category:"vouchers",name:"Gift Voucher",blurb:"Treat yourself or someone else to waxing, grooming, skincare or massage.",priceLabel:"Ask via WhatsApp",priceSoft:!0,tag:"Vouchers",link:"https://app.squareup.com/gift/ML575BDYPNQ8B/order"}];function h(e,o,a,s){const i=[];let r=e*60+o;const d=a*60+s;for(;r<=d;){const u=String(Math.floor(r/60)).padStart(2,"0"),l=String(r%60).padStart(2,"0");i.push(`${u}:${l}`),r+=30}return i}const z=[{id:"morning",label:"Morning",detail:"7:00am – 11:30am",slots:h(7,0,11,30)},{id:"afternoon",label:"Afternoon",detail:"12:00pm – 5:00pm",slots:h(12,0,17,0)},{id:"evening",label:"Evening",detail:"5:30pm – 10:00pm",slots:h(17,30,22,0)}],V={name:"Alex Morgan",mobile:"07700 900123",email:"alex.morgan@example.com",notes:"First-time client. Prefer clipper trim on chest."};function L(e){return`${U}?text=${encodeURIComponent(e)}`}const N="Hi Dapper Solutions, I'd like to book an appointment at the Leicester studio.",Y="Hi, I'd like to enquire about Soignée Waxing for a female client. Please could you share availability?",C="dapper-booking-v2",k="dapper-checks-v1",x="dapper-concept-dismissed",t={category:"all",bookingCategory:"all",selected:[],day:null,slot:"",step:1,details:{name:"",mobile:"",email:"",notes:""},booking:null,lastRenderedStep:null},n={conceptBar:document.getElementById("conceptBar"),dismissConcept:document.getElementById("dismissConcept"),menuBtn:document.getElementById("menuBtn"),mobileNav:document.getElementById("mobileNav"),filterRow:document.getElementById("filterRow"),treatmentGrid:document.getElementById("treatmentGrid"),sessionDrawer:document.getElementById("sessionDrawer"),drawerBackdrop:document.getElementById("drawerBackdrop"),closeSession:document.getElementById("closeSession"),sessionList:document.getElementById("sessionList"),emptySession:document.getElementById("emptySession"),bookingFilterRow:document.getElementById("bookingFilterRow"),bookingTreatmentList:document.getElementById("bookingTreatmentList"),dayRow:document.getElementById("dayRow"),slotGroups:document.getElementById("slotGroups"),fillDemoDetails:document.getElementById("fillDemoDetails"),fieldName:document.getElementById("fieldName"),fieldMobile:document.getElementById("fieldMobile"),fieldEmail:document.getElementById("fieldEmail"),fieldNotes:document.getElementById("fieldNotes"),formError:document.getElementById("formError"),reviewCard:document.getElementById("reviewCard"),confirmationCard:document.getElementById("confirmationCard"),bookingBack:document.getElementById("bookingBack"),bookingNext:document.getElementById("bookingNext"),bookingFoot:document.getElementById("bookingFoot"),stepRail:document.getElementById("stepRail"),sessionTitle:document.getElementById("sessionTitle")};function K(){try{const e=JSON.parse(localStorage.getItem(C)||"null");if(!e)return;t.selected=Array.isArray(e.selected)?e.selected:[],t.day=e.day||null,t.slot=e.slot||"",t.details={...t.details,...e.details||{}},t.booking=e.booking||null}catch{}}function p(){localStorage.setItem(C,JSON.stringify({selected:t.selected,day:t.day,slot:t.slot,details:t.details,booking:t.booking}))}function $(e){if(!e)return"";const[o,a]=e.split(":").map(Number),s=o>=12?"pm":"am";return`${(o+11)%12+1}:${String(a).padStart(2,"0")}${s}`}function X(e=14){const o=[],a=new Date;for(let s=0;s<e;s+=1){const i=new Date(a);i.setHours(12,0,0,0),i.setDate(a.getDate()+s);const r=[i.getFullYear(),String(i.getMonth()+1).padStart(2,"0"),String(i.getDate()).padStart(2,"0")].join("-");o.push({iso:r,weekday:i.toLocaleDateString("en-GB",{weekday:"short"}),day:i.toLocaleDateString("en-GB",{day:"numeric"}),month:i.toLocaleDateString("en-GB",{month:"short"}),full:i.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"})})}return o}const g=X();function A(){return f.filter(e=>t.selected.includes(e.id))}function M(){return g.find(e=>e.iso===t.day)||null}function R(e){let o=0;for(let a=0;a<e.length;a+=1)o=o*31+e.charCodeAt(a)>>>0;return o}function y(e,o){const a=new Date,s=[a.getFullYear(),String(a.getMonth()+1).padStart(2,"0"),String(a.getDate()).padStart(2,"0")].join("-");if(e===s){const[i,r]=o.split(":").map(Number),d=new Date(a);if(d.setHours(i,r,0,0),d<=a)return!1}return!0}function Z(){return`DS-DEMO-${String(1e3+R(String(Date.now()))%9e3)}`}function Q(){const e=t.booking;if(!e)return N;const o=e.treatments.map(s=>s.name).join(", ");return[e.status==="cancelled"?"Hi Dapper Solutions, I cancelled a demo booking on the redesign concept and would like help with a real appointment.":"Hi Dapper Solutions, I have just tried the demo booking on the redesign concept.",`Demo reference: ${e.reference}`,`Treatments: ${o}`,`Preferred time: ${e.dayLabel} at ${$(e.slot)}`,"Please could you help with a real appointment?"].join(`
@@ -460,10 +748,10 @@ html.js-chapters .chapter:not(.hero):before{transform:translateX(-50%) scaleX(1)
           </span>
         </a>
         <nav class="desktop-nav" aria-label="Primary">
-          <a href="#treatments">Treatments</a>
           <a href="#first-visit">First visit</a>
           <a href="#soignee">Soignée</a>
           <a href="#visit">Visit</a>
+          <a href="#treatments">Treatments</a>
         </nav>
         <div class="header-actions">
           <a class="text-link hide-mobile" href="tel:+447537180145">07537 180145</a>
@@ -478,11 +766,11 @@ html.js-chapters .chapter:not(.hero):before{transform:translateX(-50%) scaleX(1)
         </div>
       </div>
       <nav class="mobile-nav" id="mobileNav" hidden>
-        <a href="#treatments">Treatments</a>
         <a href="#first-visit">First visit</a>
         <a href="#aftercare">Aftercare</a>
         <a href="#soignee">Soignée Waxing</a>
         <a href="#visit">Visit &amp; hours</a>
+        <a href="#treatments">Treatments</a>
         <a href="tel:+447537180145">Call 07537 180145</a>
       </nav>
     </header>
@@ -562,28 +850,10 @@ html.js-chapters .chapter:not(.hero):before{transform:translateX(-50%) scaleX(1)
         </div>
       </section>
 
-      <section class="section chapter" id="treatments" data-chapter="3" data-chapter-name="Treatments">
-        <div class="wrap">
-          <p class="chapter-label" aria-hidden="true"><span class="cl-num">03</span><span class="cl-sep">/</span><span class="cl-total">06</span><span class="cl-dot">·</span><span class="cl-name">Treatments</span></p>
-          <div class="section-head">
-            <p class="eyebrow">Treatment explorer</p>
-            <h2>Choose the finish that suits you.</h2>
-            <p>
-              Filter by category, add treatments to your session, or tap Book this treatment to start the demo booking.
-              The popular combo is £100. Other treatments are confirmed when you enquire. This demo takes no payment.
-            </p>
-          </div>
-
-          <div class="filter-row" role="tablist" aria-label="Treatment categories" id="filterRow"></div>
-          <div class="treatment-grid" id="treatmentGrid"></div>
-          <p class="service-note">Also available: manicures, body shaving, and add-on services from £6 that can be added to a main treatment. Message the studio on WhatsApp for details.</p>
-        </div>
-      </section>
-
-      <section class="section section-alt chapter" id="first-visit" data-chapter="4" data-chapter-name="First-Timer Guide">
+      <section class="section section-alt chapter" id="first-visit" data-chapter="3" data-chapter-name="First-Timer Guide">
         <span id="aftercare" class="anchor-alias" aria-hidden="true"></span>
         <div class="wrap">
-          <p class="chapter-label" aria-hidden="true"><span class="cl-num">04</span><span class="cl-sep">/</span><span class="cl-total">06</span><span class="cl-dot">·</span><span class="cl-name">First-Timer Guide</span></p>
+          <p class="chapter-label" aria-hidden="true"><span class="cl-num">03</span><span class="cl-sep">/</span><span class="cl-total">06</span><span class="cl-dot">·</span><span class="cl-name">First-Timer Guide</span></p>
           <div class="section-head">
             <p class="eyebrow">First-timer guide</p>
             <h2>Arrive prepared. Leave clear on aftercare.</h2>
@@ -708,10 +978,10 @@ html.js-chapters .chapter:not(.hero):before{transform:translateX(-50%) scaleX(1)
         </div>
       </section>
 
-      <section class="section chapter" id="soignee" data-chapter="5" data-chapter-name="Soignée">
+      <section class="section chapter" id="soignee" data-chapter="4" data-chapter-name="Soignée">
         <div class="wrap soignee-card">
           <div>
-            <p class="chapter-label" aria-hidden="true"><span class="cl-num">05</span><span class="cl-sep">/</span><span class="cl-total">06</span><span class="cl-dot">·</span><span class="cl-name">Soignée</span></p>
+            <p class="chapter-label" aria-hidden="true"><span class="cl-num">04</span><span class="cl-sep">/</span><span class="cl-total">06</span><span class="cl-dot">·</span><span class="cl-name">Soignée</span></p>
             <p class="eyebrow">Female clients</p>
             <h2>Also welcome under Soignée Waxing.</h2>
             <p>
@@ -722,6 +992,17 @@ html.js-chapters .chapter:not(.hero):before{transform:translateX(-50%) scaleX(1)
               Female intimate waxing is not offered. If that is something you would like the studio to consider, say so when you enquire.
             </p>
           </div>
+          <aside class="soignee-visual" aria-label="Soignée Waxing at a glance">
+            <span class="sv-mark" aria-hidden="true">S</span>
+            <p class="sv-kicker">Sister brand</p>
+            <p class="sv-title">Soignée <em>Waxing</em></p>
+            <ul class="sv-list">
+              <li><span>01</span>Full body waxing</li>
+              <li><span>02</span>Skincare</li>
+              <li><span>03</span>Massage</li>
+            </ul>
+            <p class="sv-foot">Carried out by a male therapist</p>
+          </aside>
           <div class="soignee-actions">
             <a class="btn btn-gold" data-wa-soignee href="https://wa.me/447537180145">Enquire for Soignée</a>
             <a class="btn btn-ghost" href="https://www.dappersolutions.co.uk/female-clients" target="_blank" rel="noreferrer">Current female-client page</a>
@@ -729,11 +1010,11 @@ html.js-chapters .chapter:not(.hero):before{transform:translateX(-50%) scaleX(1)
         </div>
       </section>
 
-      <div class="chapter chapter-close" id="visit-chapter" data-chapter="6" data-chapter-name="Visit &amp; Hours">
+      <div class="chapter" id="visit-chapter" data-chapter="5" data-chapter-name="Visit &amp; Hours">
       <section class="section section-alt" id="visit">
         <div class="wrap visit-grid">
           <div>
-            <p class="chapter-label" aria-hidden="true"><span class="cl-num">06</span><span class="cl-sep">/</span><span class="cl-total">06</span><span class="cl-dot">·</span><span class="cl-name">Visit &amp; Hours</span></p>
+            <p class="chapter-label" aria-hidden="true"><span class="cl-num">05</span><span class="cl-sep">/</span><span class="cl-total">06</span><span class="cl-dot">·</span><span class="cl-name">Visit &amp; Hours</span></p>
             <p class="eyebrow">Visit the studio</p>
             <h2>Leicester City Centre, seven days a week.</h2>
             <ul class="visit-list">
@@ -781,6 +1062,79 @@ html.js-chapters .chapter:not(.hero):before{transform:translateX(-50%) scaleX(1)
           </div>
         </div>
       </section>
+    </div>
+
+      <section class="section chapter chapter-close" id="treatments" data-chapter="6" data-chapter-name="Treatments">
+        <div class="wrap treat-wrap">
+          <p class="chapter-label" aria-hidden="true"><span class="cl-num">06</span><span class="cl-sep">/</span><span class="cl-total">06</span><span class="cl-dot">·</span><span class="cl-name">Treatments</span></p>
+          <div class="section-head">
+            <p class="eyebrow">Treatment explorer</p>
+            <h2>Choose the finish that suits you.</h2>
+            <p>
+              Filter by category, add treatments to your session, or tap Book this treatment to start the demo booking.
+              The popular combo is £100. Other treatments are confirmed when you enquire. This demo takes no payment.
+            </p>
+          </div>
+
+          <div class="treat-highlights" aria-label="Treatment highlights">
+            <article class="treat-highlight">
+              <span class="th-kicker">Body waxing</span>
+              <strong class="th-name">Back, chest &amp; legs</strong>
+              <span class="th-price">from £26</span>
+            </article>
+            <article class="treat-highlight is-feature">
+              <span class="th-kicker">Popular combo</span>
+              <strong class="th-name">Back, shoulder &amp; neck wax + upper body grooming</strong>
+              <span class="th-price">£100</span>
+            </article>
+            <article class="treat-highlight">
+              <span class="th-kicker">Skincare</span>
+              <strong class="th-name">Signature Men’s Pedicure</strong>
+              <span class="th-price">£55</span>
+            </article>
+          </div>
+
+          <div class="treat-cta-row">
+            <button class="btn btn-gold treat-toggle" type="button" id="treatToggle" aria-expanded="false" aria-controls="treatmentOptions" hidden>
+              <span class="treat-toggle-label">View Treatment Options</span>
+              <svg class="treat-toggle-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+            </button>
+          </div>
+
+          <div class="treatment-options" id="treatmentOptions">
+<noscript>
+  <style>.treat-toggle{display:none!important}.treatment-options{display:block!important}</style>
+  <ul class="noscript-treatments">
+    <li>Back, Shoulder &amp; Neck Wax + Upper Body Grooming — £100</li>
+    <li>Back, Shoulders &amp; Neck — from £26</li>
+    <li>Chest &amp; Stomach — from £26</li>
+    <li>Underarms — Price on enquiry</li>
+    <li>Legs — from £26</li>
+    <li>Full Body — Ask via WhatsApp</li>
+    <li>Specialist Male Intimate Waxing — Ask via WhatsApp</li>
+    <li>Body Grooming (Manscaping) — from £20</li>
+    <li>Upper Body Grooming — Ask via WhatsApp</li>
+    <li>Luxurious Facial — Price on enquiry</li>
+    <li>Butt Facial — Ask via WhatsApp</li>
+    <li>Signature Men’s Pedicure — £55</li>
+    <li>Back Facial — Ask via WhatsApp</li>
+    <li>Tailored Male Massage — Consultation first</li>
+    <li>Gift Voucher — Ask via WhatsApp</li>
+  </ul>
+  <p><a href="https://dapper-waxing-solutions.square.site/">Book on the live site</a></p>
+</noscript>
+
+          <div class="treat-options-head">
+            <p class="eyebrow">All treatment options</p>
+            <p>Filter by category, then tap a treatment to start the demo booking.</p>
+          </div>
+          <div class="filter-row" role="tablist" aria-label="Treatment categories" id="filterRow"></div>
+          <div class="treatment-grid" id="treatmentGrid"></div>
+          <p class="service-note">Also available: manicures, body shaving, and add-on services from £6 that can be added to a main treatment. Message the studio on WhatsApp for details.</p>
+          </div>
+        </div>
+      </section>
+
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <div>
@@ -793,7 +1147,6 @@ html.js-chapters .chapter:not(.hero):before{transform:translateX(-50%) scaleX(1)
         </p>
       </div>
     </footer>
-    </div>
     </main>
 
     <div class="mobile-bar" id="mobileBar">
@@ -1295,6 +1648,9 @@ html.js-chapters .chapter:not(.hero):before{transform:translateX(-50%) scaleX(1)
       });
     }
     mark(Array.prototype.slice.call(document.querySelectorAll(".trust-grid article")), 0);
+    mark(Array.prototype.slice.call(document.querySelectorAll(".treat-highlight")), 0);
+    var tcta = document.querySelector(".treat-cta-row"); if (tcta) mark([tcta], 3);
+    var sv = document.querySelector(".soignee-visual"); if (sv) mark([sv], 1);
     var t = document.getElementById("treatments");
     if (t) {
       var fr = t.querySelector(".filter-row"); if (fr) mark([fr], 0);
@@ -1327,6 +1683,36 @@ html.js-chapters .chapter:not(.hero):before{transform:translateX(-50%) scaleX(1)
       new MutationObserver(function () {
         markCards(treatChapter && treatChapter.classList.contains("is-revealed"));
       }).observe(gridEl, { childList: true });
+    }
+
+    // v5: treatment options toggle (no-JS keeps options visible)
+    var treatToggle = document.getElementById("treatToggle");
+    var treatOptions = document.getElementById("treatmentOptions");
+    if (treatToggle && treatOptions && t) {
+      root.classList.add("js-treat");
+      treatToggle.hidden = false;
+      var setTreat = function (open, scroll) {
+        treatToggle.setAttribute("aria-expanded", open ? "true" : "false");
+        treatToggle.querySelector(".treat-toggle-label").textContent = open ? "Hide Treatment Options" : "View Treatment Options";
+        treatOptions.classList.toggle("is-open", open);
+        t.classList.toggle("is-expanded", open);
+        if (open) {
+          treatOptions.querySelectorAll(".ch-item").forEach(function (c) { c.classList.add("ch-late"); });
+          staggerIn(gridEl, ".treatment-card", "is-filtering");
+          if (scroll) setTimeout(function () {
+            var top = treatOptions.getBoundingClientRect().top + window.scrollY - (headerOffset() + 12);
+            window.scrollTo({ top: Math.max(0, top), behavior: reduce ? "auto" : "smooth" });
+          }, 80);
+        } else if (scroll) {
+          var top2 = t.getBoundingClientRect().top + window.scrollY - (headerOffset() - 6);
+          window.scrollTo({ top: Math.max(0, top2), behavior: reduce ? "auto" : "smooth" });
+        }
+        setTimeout(function () { window.dispatchEvent(new Event('resize')); }, 120);
+      };
+      treatToggle.addEventListener("click", function () {
+        setTreat(treatToggle.getAttribute("aria-expanded") !== "true", true);
+      });
+      window.dapperTreat = setTreat;
     }
 
     // Rail + pill
