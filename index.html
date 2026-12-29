@@ -1064,6 +1064,199 @@ html.welcome-pending .hero-copy .eyebrow,html.welcome-pending .hero-copy h1,html
   .hero .chapter-stage > .hero-bg{z-index:0}
 }
 
+
+/* ---------- v8: first-timer guide, single view ---------- */
+#first-visit .after-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+#first-visit .after-list li{position:relative;padding-left:20px;color:#F6F1E7;font-size:.95rem;line-height:1.4}
+#first-visit .after-list li:before{content:"";position:absolute;left:1px;top:.48em;width:6px;height:6px;border-radius:50%;background:#D8B979}
+#first-visit #guide-after{background:radial-gradient(500px 240px at 100% 0%,rgba(216,185,121,.16),transparent 70%),#102E26;border-color:#102E26}
+#first-visit #guide-after h3{color:#F6F1E7}
+#first-visit .guide-panel h3{margin:0 0 10px;color:#10211C}
+#first-visit .guide-panel > *{flex-shrink:0}
+#first-visit .faq-list p{margin:0;padding-bottom:8px;color:#3B4C45;line-height:1.4}
+
+
+@media(min-width:760px){
+ #first-visit > .chapter-stage > .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto minmax(0,1fr);gap:16px clamp(24px,3vw,44px);align-content:stretch}
+ #first-visit .wrap > .chapter-label{grid-column:1 / -1;grid-row:1;align-self:end;margin:0 0 -8px}
+ #first-visit .wrap > .section-head{grid-column:1 / -1;grid-row:2;max-width:none;margin:0 0 6px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(24px,3vw,44px);align-items:end}
+ #first-visit .section-head .eyebrow{grid-column:1 / -1;margin-bottom:8px}
+ #first-visit .section-head h2{grid-column:1;margin:0;font-size:clamp(2.8rem,4.6vw,4.4rem)}
+ #first-visit .section-head > p:not(.eyebrow){grid-column:2;margin:0 0 6px;font-size:1.05rem}
+ #first-visit .wrap > .guide-panel{padding:clamp(18px,1.8vw,28px);align-self:stretch;justify-content:center}
+ #first-visit .wrap > #guide-prep{grid-column:1;grid-row:3 / span 2;justify-content:space-evenly}
+ #first-visit .wrap > #guide-after{grid-column:2;grid-row:3}
+ #first-visit .wrap > #guide-faq{grid-column:2;grid-row:4;justify-content:space-evenly}
+ #first-visit .guide-panel h3{font-size:1.8rem;margin-bottom:14px}
+ #first-visit #guide-prep .prep-progress{margin:0 0 12px}
+ #first-visit #guide-prep .check-list{gap:12px}
+ #first-visit #guide-prep .check-list label{padding:clamp(14px,2.2svh,24px) 16px;font-size:1.05rem;line-height:1.45;align-items:center}
+ #first-visit #guide-prep .check-list strong{font-size:1.15rem;margin-bottom:4px}
+ #first-visit #guide-prep .check-list[data-checklist="prep"] li:before{top:50%;transform:translateY(-50%)}
+ #first-visit .after-list{gap:12px}
+ #first-visit .faq-list{gap:8px}
+ #first-visit .faq-list summary{padding:8px 0;font-size:.96rem;line-height:1.3}
+ #first-visit .faq-list p{font-size:.9rem}
+}
+@media(max-width:759px){
+ #first-visit > .chapter-stage > .wrap{display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+ #first-visit .chapter-label{margin:0;flex:0 0 auto}
+ #first-visit .section-head{margin:0;flex:0 0 auto;margin-top:-3px}
+ #first-visit .section-head .eyebrow{display:none}
+ #first-visit .section-head h2{font-size:2.15rem;line-height:1;margin:0}
+ #first-visit .section-head > p:not(.eyebrow){display:none}
+ #first-visit #guide-prep.is-active{flex:1 1 auto;justify-content:center;padding:10px 12px}
+ #first-visit #guide-after.is-active{flex:0 0 auto;justify-content:center;padding:11px 14px}
+ #first-visit #guide-faq.is-active{flex:1 1 auto;justify-content:center;padding:11px 12px}
+ #first-visit .guide-panel h3{font-size:1.4rem;margin-bottom:6px}
+ #first-visit #guide-prep .prep-progress{margin:0 0 6px;color:#10211C;font-family:var(--font-serif);font-size:1.4rem;font-weight:600;letter-spacing:-.02em;text-transform:none;line-height:1.05;justify-content:space-between}
+ #first-visit #guide-prep .check-list{gap:5px;padding-left:20px}
+ #first-visit #guide-prep .check-list[data-checklist="prep"]:before,
+ #first-visit #guide-prep .check-list[data-checklist="prep"]:after{left:5px}
+ #first-visit #guide-prep .check-list[data-checklist="prep"] li:before{left:-18px;top:50%;transform:translateY(-50%);width:9px;height:9px}
+ #first-visit #guide-prep .check-list label{padding:6px 9px;gap:8px;align-items:center;border-radius:9px}
+ #first-visit #guide-prep .check-list label{grid-template-columns:18px 1fr}
+ #first-visit #guide-prep .check-list input{margin:0;width:17px;height:17px}
+ #first-visit #guide-prep .check-list span{font-size:.82rem;line-height:1.3}
+ #first-visit #guide-prep .check-list strong{font-size:.9rem;margin-bottom:1px}
+ #first-visit .after-list{gap:5px}
+ #first-visit .after-list li{font-size:.81rem;line-height:1.28;padding-left:15px}
+ #first-visit .faq-list{gap:4px}
+ #first-visit .faq-list details{padding:0 10px;border-radius:9px}
+ #first-visit .faq-list summary{padding:7px 0;font-size:.86rem;line-height:1.25;gap:8px}
+ #first-visit .faq-list summary:after{width:20px;height:20px}
+ #first-visit .faq-list p{font-size:.81rem;padding-bottom:7px}
+}
+@media(max-width:1023px) and (min-width:760px){
+ #first-visit .section-head h2{font-size:2.8rem}
+}
+@media(min-width:760px) and (max-height:800px){
+ #first-visit > .chapter-stage > .wrap{row-gap:10px}
+ #first-visit .wrap > .guide-panel{padding:16px 20px}
+ #first-visit .guide-panel h3{font-size:1.5rem;margin-bottom:8px}
+ #first-visit .after-list{gap:6px}
+ #first-visit .after-list li{font-size:.86rem;line-height:1.3}
+ #first-visit .faq-list summary{padding:5px 0}
+}
+@media(max-width:759px) and (max-height:760px){
+ #first-visit > .chapter-stage > .wrap{gap:7px}
+ #first-visit .section-head h2{font-size:1.8rem}
+}
+#first-visit #guide-prep .prep-progress{font-family:var(--font-serif);font-size:1.8rem;font-weight:600;letter-spacing:-.02em;text-transform:none;line-height:1.05;color:#10211C;justify-content:space-between;gap:12px}
+#first-visit .prep-count{font-family:var(--font-sans);font-size:.75rem;font-weight:400;letter-spacing:.02em;color:#4E5F58;white-space:nowrap}
+#first-visit .prep-count b{color:#7A5A24}
+@media(max-width:759px){#first-visit #guide-prep .prep-progress{font-size:1.4rem}}
+    
+/* v8 refinements */
+@media(max-width:759px){
+ #first-visit#first-visit.chapter{padding-top:28px;padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom) + 8px)}
+ #first-visit > .chapter-stage > .wrap{gap:9px}
+ #first-visit #guide-prep.is-active{flex:1.15 1 auto;padding:11px 12px}
+ #first-visit #guide-after.is-active{flex:1 1 auto;padding:11px 14px}
+ #first-visit #guide-faq.is-active{flex:0 0 auto;padding:0;background:transparent;border:0;box-shadow:none}
+ #first-visit #guide-faq h3{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+ #first-visit #guide-prep .check-list{gap:6px}
+ #first-visit #guide-prep .check-list label{padding:7px 9px}
+ #first-visit #guide-prep .check-list span{font-size:.83rem;line-height:1.3}
+ #first-visit .after-list{gap:7px}
+ #first-visit .after-list li{font-size:.83rem;line-height:1.3}
+ #first-visit .faq-list{gap:5px}
+ #first-visit .faq-list details{background:#FFFDF8;padding:0 12px}
+ #first-visit .faq-list summary{min-height:35px;padding:6px 0;font-size:.87rem}
+}
+@media(min-width:760px){
+ #first-visit#first-visit.chapter{padding-top:28px;padding-bottom:28px}
+ #first-visit > .chapter-stage > .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto 1fr;gap:16px clamp(24px,3vw,44px)}
+ #first-visit .wrap > .section-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 28px;margin:0 0 4px}
+ #first-visit .section-head .eyebrow{flex:0 0 100%;margin:0}
+ #first-visit .section-head h2{font-size:clamp(2.6rem,4vw,4rem);margin:0;white-space:nowrap}
+ #first-visit .section-head > p:not(.eyebrow){margin:0 0 5px}
+ #first-visit #guide-prep .check-list{flex:1 1 auto;grid-template-rows:repeat(3,1fr);gap:14px}
+ #first-visit #guide-prep .check-list li,
+ #first-visit #guide-prep .check-list label{height:100%}
+ #first-visit #guide-prep .check-list label{padding:14px 18px}
+ #first-visit #guide-prep .prep-progress{margin-bottom:4px}
+ #first-visit #guide-faq{justify-content:flex-start}
+}
+@media(min-width:760px) and (max-width:1100px){
+ #first-visit .section-head h2{white-space:normal;font-size:2.8rem}
+}
+
+/* Align only this chapter directly beneath the sticky header */
+#first-visit#first-visit.chapter{scroll-margin-top:54px}
+@media(max-width:759px){
+ #first-visit#first-visit.chapter{padding-top:24px;padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom) + 4px)}
+ #first-visit > .chapter-stage > .wrap{gap:8px}
+ #first-visit #guide-prep.is-active{padding:10px 12px}
+ #first-visit #guide-after.is-active{padding:10px 14px}
+ #first-visit #guide-prep .check-list{gap:5px}
+ #first-visit #guide-prep .check-list label{padding:6px 9px}
+ #first-visit .after-list{gap:5px}
+ #first-visit .faq-list summary{min-height:34px;padding:5px 0}
+}
+@media(min-width:760px){
+ #first-visit #guide-faq{justify-content:center}
+ #first-visit #guide-faq .faq-list{flex:1 1 auto;grid-template-rows:repeat(4,minmax(min-content,1fr));align-content:stretch}
+ #first-visit #guide-faq .faq-list details{display:flex;flex-direction:column;justify-content:center}
+ #first-visit #guide-prep .check-list{flex:0 0 auto;grid-template-rows:none;gap:18px}
+ #first-visit #guide-prep .check-list li,
+ #first-visit #guide-prep .check-list label{height:auto}
+ #first-visit#first-visit #guide-prep .check-list label{padding:24px 18px}
+ #first-visit .after-list li{font-size:1rem}
+}
+@media(max-width:759px){
+ #first-visit#first-visit.chapter{padding-top:30px}
+ #first-visit #guide-prep .check-list li{min-height:0}
+ #first-visit #guide-prep .check-list strong{display:inline;font-size:.88rem;margin:0}
+ #first-visit #guide-prep .check-list strong:after{content:". "}
+ #first-visit #guide-prep .check-list span{font-size:.84rem;line-height:1.38}
+ #first-visit #guide-prep .check-list label{padding:8px 9px}
+ #first-visit .faq-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ #first-visit .faq-list details{display:flex;flex-direction:column;justify-content:center;padding:0 10px}
+ #first-visit .faq-list details[open]{grid-column:1 / -1}
+ #first-visit .faq-list summary{min-height:44px;padding:7px 0;font-size:.83rem;line-height:1.25;gap:5px}
+ #first-visit .faq-list summary:after{width:18px;height:18px}
+}
+@media(max-width:759px){
+ #first-visit#first-visit .faq-list{grid-template-columns:1fr;gap:5px}
+ #first-visit#first-visit .faq-list details{padding:0 12px}
+ #first-visit#first-visit .faq-list summary{min-height:34px;padding:5px 0;font-size:.86rem}
+ #first-visit .after-list li{font-size:.82rem}
+}
+@media(min-width:760px){
+ #first-visit#first-visit #guide-faq .faq-list{flex:0 0 auto;grid-template-rows:none}
+ #first-visit#first-visit #guide-faq{justify-content:space-evenly}
+ #first-visit#first-visit #guide-faq .faq-list details{display:block}
+ #first-visit#first-visit #guide-faq .faq-list summary{padding:11px 0}
+ #first-visit#first-visit .wrap > #guide-prep{justify-content:flex-start;padding-top:28px}
+ #first-visit#first-visit #guide-prep .check-list{flex:1 1 auto;grid-template-rows:repeat(3,1fr);align-content:stretch}
+ #first-visit#first-visit #guide-prep .check-list li{display:flex;flex-direction:column}
+ #first-visit#first-visit #guide-prep .check-list label{flex:1 1 auto;padding:16px 18px}
+}
+@media(min-width:760px) and (max-height:800px){
+ #first-visit#first-visit #guide-faq .faq-list summary{padding:6px 0}
+}
+@media(max-width:759px){
+ #first-visit#first-visit.chapter{padding-top:32px}
+ #first-visit#first-visit > .chapter-stage > .wrap{gap:9px}
+}
+@media(min-width:760px){
+ #first-visit#first-visit#first-visit.chapter{scroll-margin-top:66px;padding-top:36px;padding-bottom:24px}
+ #first-visit#first-visit .section-head .eyebrow{display:none}
+}
+@media(max-width:759px){
+ #first-visit#first-visit#first-visit.chapter{padding-top:30px;padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom) + 4px)}
+ #first-visit#first-visit#first-visit > .chapter-stage > .wrap{gap:8px}
+ #first-visit#first-visit#first-visit #guide-prep .check-list label{padding:7px 9px}
+}
+/* Very short phones: pair the FAQ questions so the chapter remains compact */
+@media(max-width:759px) and (max-height:760px){
+ #first-visit#first-visit#first-visit .faq-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ #first-visit#first-visit#first-visit .faq-list details{padding:0 8px;display:flex;flex-direction:column;justify-content:center}
+ #first-visit#first-visit#first-visit .faq-list details[open]{grid-column:1 / -1}
+ #first-visit#first-visit#first-visit .faq-list summary{min-height:42px;font-size:.79rem;gap:4px}
+ #first-visit#first-visit#first-visit.chapter{padding-top:22px}
+}
 </style>
     <script type="module">
 (function(){const o=document.createElement("link").relList;if(o&&o.supports&&o.supports("modulepreload"))return;for(const i of document.querySelectorAll('link[rel="modulepreload"]'))s(i);new MutationObserver(i=>{for(const r of i)if(r.type==="childList")for(const d of r.addedNodes)d.tagName==="LINK"&&d.rel==="modulepreload"&&s(d)}).observe(document,{childList:!0,subtree:!0});function a(i){const r={};return i.integrity&&(r.integrity=i.integrity),i.referrerPolicy&&(r.referrerPolicy=i.referrerPolicy),i.crossOrigin==="use-credentials"?r.credentials="include":i.crossOrigin==="anonymous"?r.credentials="omit":r.credentials="same-origin",r}function s(i){if(i.ep)return;i.ep=!0;const r=a(i);fetch(i.href,r)}})();const U="https://wa.me/447537180145",J="3 Victoria Mews, De Montfort Place, Leicester, LE1&nbsp;7GZ",D=[{id:"all",label:"All"},{id:"waxing",label:"Body Waxing"},{id:"intimate",label:"Intimate"},{id:"grooming",label:"Grooming"},{id:"skincare",label:"Skincare"},{id:"massage",label:"Massage"},{id:"vouchers",label:"Vouchers"}],f=[{id:"combo-back-upper",category:"waxing",name:"Back, Shoulder & Neck Wax + Upper Body Grooming",blurb:"A popular combination: wax the back, shoulders and neck, then precision-groom the upper body for a clean, finished look.",priceLabel:"£100",priceSoft:!1,tag:"Popular combo",featured:!0},{id:"wax-back",category:"waxing",name:"Back, Shoulders & Neck",blurb:"A smooth, clean, fuzz-free finish across the back, shoulders and neck.",priceLabel:"from £26",priceSoft:!0,tag:"Body waxing"},{id:"wax-chest",category:"waxing",name:"Chest & Stomach",blurb:"Clear the chest and stomach for a cleaner outline, with a fresh, even finish.",priceLabel:"from £26",priceSoft:!0,tag:"Body waxing"},{id:"wax-underarms",category:"waxing",name:"Underarms",blurb:"A tidy, comfortable underarm wax for everyday freshness.",priceLabel:"Price on enquiry",priceSoft:!0,tag:"Body waxing"},{id:"wax-legs",category:"waxing",name:"Legs",blurb:"Full or partial leg waxing for a smooth, low-maintenance finish.",priceLabel:"from £26",priceSoft:!0,tag:"Body waxing"},{id:"wax-full",category:"waxing",name:"Full Body",blurb:"Top-to-toe hair removal for a smooth, clean, fuzz-free result.",priceLabel:"Ask via WhatsApp",priceSoft:!0,tag:"Body waxing"},{id:"intimate-specialist",category:"intimate",name:"Specialist Male Intimate Waxing",blurb:"Private, comfortable and judgement-free intimate waxing in a studio designed for men.",priceLabel:"Ask via WhatsApp",priceSoft:!0,tag:"Intimate"},{id:"groom-body",category:"grooming",name:"Body Grooming (Manscaping)",blurb:"Precision clipper grooming for a neat, tidy finish without waxing, including harder-to-reach areas.",priceLabel:"from £20",priceSoft:!0,tag:"Grooming"},{id:"groom-upper",category:"grooming",name:"Upper Body Grooming",blurb:"Clipper grooming for the upper body when you want a tidy finish rather than a full wax.",priceLabel:"Ask via WhatsApp",priceSoft:!0,tag:"Grooming"},{id:"skin-facial",category:"skincare",name:"Luxurious Facial",blurb:"A refined facial to cleanse, refresh and look after male skin.",priceLabel:"Price on enquiry",priceSoft:!0,tag:"Skincare"},{id:"skin-butt",category:"skincare",name:"Butt Facial",blurb:"Targeted skincare for the buttocks, including rough or bumpy skin.",priceLabel:"Ask via WhatsApp",priceSoft:!0,tag:"Skincare"},{id:"skin-pedicure",category:"skincare",name:"Signature Men's Pedicure",blurb:"Trimming and shaping, cuticle tidy, foot exfoliation, hard skin reduction, a nourishing foot mask, relaxing foot massage and a moisturising finish.",priceLabel:"£55",priceSoft:!1,tag:"Skincare"},{id:"skin-back",category:"skincare",name:"Back Facial",blurb:"A specialist back facial for congested, uneven or blemish-prone skin.",priceLabel:"Ask via WhatsApp",priceSoft:!0,tag:"Skincare"},{id:"massage-tailored",category:"massage",name:"Tailored Male Massage",blurb:"A relaxing massage shaped around you after a short consultation.",priceLabel:"Consultation first",priceSoft:!0,tag:"Massage"},{id:"voucher-gift",category:"vouchers",name:"Gift Voucher",blurb:"Treat yourself or someone else to waxing, grooming, skincare or massage.",priceLabel:"Ask via WhatsApp",priceSoft:!0,tag:"Vouchers",link:"https://app.squareup.com/gift/ML575BDYPNQ8B/order"}];function h(e,o,a,s){const i=[];let r=e*60+o;const d=a*60+s;for(;r<=d;){const u=String(Math.floor(r/60)).padStart(2,"0"),l=String(r%60).padStart(2,"0");i.push(`${u}:${l}`),r+=30}return i}const z=[{id:"morning",label:"Morning",detail:"7:00am – 11:30am",slots:h(7,0,11,30)},{id:"afternoon",label:"Afternoon",detail:"12:00pm – 5:00pm",slots:h(12,0,17,0)},{id:"evening",label:"Evening",detail:"5:30pm – 10:00pm",slots:h(17,30,22,0)}],V={name:"Alex Morgan",mobile:"07700 900123",email:"alex.morgan@example.com",notes:"First-time client. Prefer clipper trim on chest."};function L(e){return`${U}?text=${encodeURIComponent(e)}`}const N="Hi Dapper Solutions, I'd like to book an appointment at the Leicester studio.",Y="Hi, I'd like to enquire about Soignée Waxing for a female client. Please could you share availability?",C="dapper-booking-v2",k="dapper-checks-v1",x="dapper-concept-dismissed",t={category:"all",bookingCategory:"all",selected:[],day:null,slot:"",step:1,details:{name:"",mobile:"",email:"",notes:""},booking:null,lastRenderedStep:null},n={conceptBar:document.getElementById("conceptBar"),dismissConcept:document.getElementById("dismissConcept"),menuBtn:document.getElementById("menuBtn"),mobileNav:document.getElementById("mobileNav"),filterRow:document.getElementById("filterRow"),treatmentGrid:document.getElementById("treatmentGrid"),sessionDrawer:document.getElementById("sessionDrawer"),drawerBackdrop:document.getElementById("drawerBackdrop"),closeSession:document.getElementById("closeSession"),sessionList:document.getElementById("sessionList"),emptySession:document.getElementById("emptySession"),bookingFilterRow:document.getElementById("bookingFilterRow"),bookingTreatmentList:document.getElementById("bookingTreatmentList"),dayRow:document.getElementById("dayRow"),slotGroups:document.getElementById("slotGroups"),fillDemoDetails:document.getElementById("fillDemoDetails"),fieldName:document.getElementById("fieldName"),fieldMobile:document.getElementById("fieldMobile"),fieldEmail:document.getElementById("fieldEmail"),fieldNotes:document.getElementById("fieldNotes"),formError:document.getElementById("formError"),reviewCard:document.getElementById("reviewCard"),confirmationCard:document.getElementById("confirmationCard"),bookingBack:document.getElementById("bookingBack"),bookingNext:document.getElementById("bookingNext"),bookingFoot:document.getElementById("bookingFoot"),stepRail:document.getElementById("stepRail"),sessionTitle:document.getElementById("sessionTitle")};function K(){try{const e=JSON.parse(localStorage.getItem(C)||"null");if(!e)return;t.selected=Array.isArray(e.selected)?e.selected:[],t.day=e.day||null,t.slot=e.slot||"",t.details={...t.details,...e.details||{}},t.booking=e.booking||null}catch{}}function p(){localStorage.setItem(C,JSON.stringify({selected:t.selected,day:t.day,slot:t.slot,details:t.details,booking:t.booking}))}function $(e){if(!e)return"";const[o,a]=e.split(":").map(Number),s=o>=12?"pm":"am";return`${(o+11)%12+1}:${String(a).padStart(2,"0")}${s}`}function X(e=14){const o=[],a=new Date;for(let s=0;s<e;s+=1){const i=new Date(a);i.setHours(12,0,0,0),i.setDate(a.getDate()+s);const r=[i.getFullYear(),String(i.getMonth()+1).padStart(2,"0"),String(i.getDate()).padStart(2,"0")].join("-");o.push({iso:r,weekday:i.toLocaleDateString("en-GB",{weekday:"short"}),day:i.toLocaleDateString("en-GB",{day:"numeric"}),month:i.toLocaleDateString("en-GB",{month:"short"}),full:i.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"})})}return o}const g=X();function A(){return f.filter(e=>t.selected.includes(e.id))}function M(){return g.find(e=>e.iso===t.day)||null}function R(e){let o=0;for(let a=0;a<e.length;a+=1)o=o*31+e.charCodeAt(a)>>>0;return o}function y(e,o){const a=new Date,s=[a.getFullYear(),String(a.getMonth()+1).padStart(2,"0"),String(a.getDate()).padStart(2,"0")].join("-");if(e===s){const[i,r]=o.split(":").map(Number),d=new Date(a);if(d.setHours(i,r,0,0),d<=a)return!1}return!0}function Z(){return`DS-DEMO-${String(1e3+R(String(Date.now()))%9e3)}`}function Q(){const e=t.booking;if(!e)return N;const o=e.treatments.map(s=>s.name).join(", ");return[e.status==="cancelled"?"Hi Dapper Solutions, I cancelled a demo booking on the redesign concept and would like help with a real appointment.":"Hi Dapper Solutions, I have just tried the demo booking on the redesign concept.",`Demo reference: ${e.reference}`,`Treatments: ${o}`,`Preferred time: ${e.dayLabel} at ${$(e.slot)}`,"Please could you help with a real appointment?"].join(`
@@ -1162,7 +1355,7 @@ html.welcome-pending .hero-copy .eyebrow,html.welcome-pending .hero-copy h1,html
         <a class="btn btn-ghost" data-confirm-wa href="${L(Q())}" target="_blank" rel="noreferrer">Message on WhatsApp</a>
       </div>
     </div>
-  `}function ne(){var a;document.querySelectorAll(".booking-step").forEach(s=>{s.hidden=Number(s.dataset.step)!==t.step}),n.stepRail.querySelectorAll("li").forEach(s=>{const i=Number(s.dataset.stepLabel);s.classList.toggle("is-active",i===t.step),s.classList.toggle("is-done",i<t.step)});const e={1:"Choose treatments",2:"Date & time",3:"Your details",4:"Review & confirm",5:((a=t.booking)==null?void 0:a.status)==="cancelled"?"Booking cancelled":"Booking confirmed"};n.sessionTitle.textContent=e[t.step],t.step===5?n.bookingFoot.hidden=!0:(n.bookingFoot.hidden=!1,n.bookingBack.hidden=t.step===1,n.bookingFoot.classList.toggle("is-single",t.step===1),n.bookingNext.textContent=t.step===4?"Confirm Demo Booking (No Payment)":"Continue");const o=document.getElementById("bookingBody");o&&t.lastRenderedStep!==t.step&&(o.scrollTop=0),t.lastRenderedStep=t.step}function _(){O(),P(),ee(),H(),B(),j(),te(),oe(),ne()}function c(){F(),w(),G(),_(),p()}function v(e){t.selected.includes(e)?t.selected=t.selected.filter(o=>o!==e):t.selected=[...t.selected,e],c()}function T(e=1){t.booking&&t.booking.status==="confirmed"&&e===1&&!t.selected.length?t.step=5:t.step=e,_(),n.sessionDrawer.hidden=!1,n.drawerBackdrop.hidden=!1,document.body.classList.add("drawer-open"),n.closeSession.focus()}function S(){n.sessionDrawer.hidden=!0,n.drawerBackdrop.hidden=!0,document.body.classList.remove("drawer-open")}function ae(){var e,o;if(t.step===1){if(!t.selected.length){n.emptySession.hidden=!1,n.emptySession.textContent="Choose at least one treatment to continue.";return}t.step=2}else if(t.step===2){if(t.day||(t.day=g[0].iso),!t.slot||!y(t.day,t.slot)){n.slotGroups.insertAdjacentHTML("afterbegin",'<p class="form-error" id="slotError">Please choose an open time slot to continue.</p>');return}t.step=3}else if(t.step===3){t.details=W();const a=t.details.name&&t.details.mobile&&t.details.email;if(n.formError.hidden=!!a,!a)return;t.step=4}else if(t.step===4){const a=(e=t.booking)==null?void 0:e.reference;t.booking={reference:a||Z(),status:"confirmed",treatments:A().map(s=>({id:s.id,name:s.name,priceLabel:s.priceLabel})),day:t.day,dayLabel:(o=M())==null?void 0:o.full,slot:t.slot,details:{...t.details}},t.step=5}c()}function ie(){t.step>1&&t.step<5&&(t.step===3&&(t.details=W()),t.step-=1,c())}function se(){sessionStorage.getItem(x)==="1"&&(n.conceptBar.hidden=!0,document.body.classList.add("concept-dismissed")),n.dismissConcept.addEventListener("click",()=>{n.conceptBar.hidden=!0,document.body.classList.add("concept-dismissed"),sessionStorage.setItem(x,"1")})}function re(){n.menuBtn.addEventListener("click",()=>{const e=n.mobileNav.hidden;n.mobileNav.hidden=!e,n.menuBtn.setAttribute("aria-expanded",String(e))}),n.mobileNav.querySelectorAll("a").forEach(e=>{e.addEventListener("click",()=>{n.mobileNav.hidden=!0,n.menuBtn.setAttribute("aria-expanded","false")})})}function E(e){document.querySelectorAll("[data-guide]").forEach(a=>{const s=a.dataset.guide===e;a.classList.toggle("is-active",s),a.setAttribute("aria-selected",String(s))}),document.querySelectorAll(".guide-panel").forEach(a=>{const s=a.id===`guide-${e}`;a.classList.toggle("is-active",s),a.hidden=!s})}function de(){document.querySelectorAll("[data-guide]").forEach(s=>{s.addEventListener("click",()=>E(s.dataset.guide))});const o=()=>{location.hash==="#aftercare"&&E("after"),location.hash==="#first-visit"&&E("prep")};o(),window.addEventListener("hashchange",o);const a=JSON.parse(localStorage.getItem(k)||"{}");document.querySelectorAll("[data-checklist]").forEach(s=>{const i=s.dataset.checklist,r=[...s.querySelectorAll("input[type=checkbox]")];r.forEach((d,u)=>{var l;d.checked=!!((l=a[i])!=null&&l[u]),d.addEventListener("change",()=>{const m=JSON.parse(localStorage.getItem(k)||"{}");m[i]=r.map(b=>b.checked),localStorage.setItem(k,JSON.stringify(m))})})})}function le(){document.querySelectorAll("[data-wa-default]").forEach(e=>{e.href=L(N),e.target="_blank",e.rel="noreferrer"}),document.querySelectorAll("[data-wa-soignee]").forEach(e=>{e.href=L(Y),e.target="_blank",e.rel="noreferrer"})}function ce(){document.querySelectorAll("[data-open-session]").forEach(e=>{e.addEventListener("click",()=>T(1))}),n.closeSession.addEventListener("click",S),n.drawerBackdrop.addEventListener("click",S),document.addEventListener("keydown",e=>{e.key==="Escape"&&S()}),n.filterRow.addEventListener("click",e=>{const o=e.target.closest("[data-category]");o&&(t.category=o.dataset.category,F(),w())}),n.treatmentGrid.addEventListener("click",e=>{const o=e.target.closest("[data-book]");if(o){t.selected.includes(o.dataset.book)||(t.selected=[...t.selected,o.dataset.book]),p(),G(),w(),T(2);return}const a=e.target.closest("[data-toggle]");a&&v(a.dataset.toggle)}),n.bookingFilterRow.addEventListener("click",e=>{const o=e.target.closest("[data-booking-category]");o&&(t.bookingCategory=o.dataset.bookingCategory,O(),P())}),n.bookingTreatmentList.addEventListener("click",e=>{const o=e.target.closest("[data-toggle]");o&&v(o.dataset.toggle)}),n.sessionList.addEventListener("click",e=>{const o=e.target.closest("[data-remove]");o&&v(o.dataset.remove)}),n.dayRow.addEventListener("click",e=>{const o=e.target.closest("[data-day]");o&&(t.day=o.dataset.day,t.slot&&!y(t.day,t.slot)&&(t.slot=""),H(),B(),p())}),n.slotGroups.addEventListener("click",e=>{const o=e.target.closest("[data-slot]");!o||o.disabled||(t.slot=o.dataset.slot,B(),p())}),n.fillDemoDetails.addEventListener("click",()=>{t.details={...V},j(),n.formError.hidden=!0,p()}),n.bookingNext.addEventListener("click",ae),n.bookingBack.addEventListener("click",ie),n.confirmationCard.addEventListener("click",e=>{if(e.target.closest("[data-reschedule]")){t.step=2,c();return}if(e.target.closest("[data-cancel-booking]")){t.booking&&(t.booking.status="cancelled"),c();return}e.target.closest("[data-new-booking]")&&(t.booking=null,t.selected=[],t.slot="",t.step=1,c())})}K();t.day||(t.day=g[0].iso);se();re();de();le();ce();c();
+  `}function ne(){var a;document.querySelectorAll(".booking-step").forEach(s=>{s.hidden=Number(s.dataset.step)!==t.step}),n.stepRail.querySelectorAll("li").forEach(s=>{const i=Number(s.dataset.stepLabel);s.classList.toggle("is-active",i===t.step),s.classList.toggle("is-done",i<t.step)});const e={1:"Choose treatments",2:"Date & time",3:"Your details",4:"Review & confirm",5:((a=t.booking)==null?void 0:a.status)==="cancelled"?"Booking cancelled":"Booking confirmed"};n.sessionTitle.textContent=e[t.step],t.step===5?n.bookingFoot.hidden=!0:(n.bookingFoot.hidden=!1,n.bookingBack.hidden=t.step===1,n.bookingFoot.classList.toggle("is-single",t.step===1),n.bookingNext.textContent=t.step===4?"Confirm Demo Booking (No Payment)":"Continue");const o=document.getElementById("bookingBody");o&&t.lastRenderedStep!==t.step&&(o.scrollTop=0),t.lastRenderedStep=t.step}function _(){O(),P(),ee(),H(),B(),j(),te(),oe(),ne()}function c(){F(),w(),G(),_(),p()}function v(e){t.selected.includes(e)?t.selected=t.selected.filter(o=>o!==e):t.selected=[...t.selected,e],c()}function T(e=1){t.booking&&t.booking.status==="confirmed"&&e===1&&!t.selected.length?t.step=5:t.step=e,_(),n.sessionDrawer.hidden=!1,n.drawerBackdrop.hidden=!1,document.body.classList.add("drawer-open"),n.closeSession.focus()}function S(){n.sessionDrawer.hidden=!0,n.drawerBackdrop.hidden=!0,document.body.classList.remove("drawer-open")}function ae(){var e,o;if(t.step===1){if(!t.selected.length){n.emptySession.hidden=!1,n.emptySession.textContent="Choose at least one treatment to continue.";return}t.step=2}else if(t.step===2){if(t.day||(t.day=g[0].iso),!t.slot||!y(t.day,t.slot)){n.slotGroups.insertAdjacentHTML("afterbegin",'<p class="form-error" id="slotError">Please choose an open time slot to continue.</p>');return}t.step=3}else if(t.step===3){t.details=W();const a=t.details.name&&t.details.mobile&&t.details.email;if(n.formError.hidden=!!a,!a)return;t.step=4}else if(t.step===4){const a=(e=t.booking)==null?void 0:e.reference;t.booking={reference:a||Z(),status:"confirmed",treatments:A().map(s=>({id:s.id,name:s.name,priceLabel:s.priceLabel})),day:t.day,dayLabel:(o=M())==null?void 0:o.full,slot:t.slot,details:{...t.details}},t.step=5}c()}function ie(){t.step>1&&t.step<5&&(t.step===3&&(t.details=W()),t.step-=1,c())}function se(){sessionStorage.getItem(x)==="1"&&(n.conceptBar.hidden=!0,document.body.classList.add("concept-dismissed")),n.dismissConcept.addEventListener("click",()=>{n.conceptBar.hidden=!0,document.body.classList.add("concept-dismissed"),sessionStorage.setItem(x,"1")})}function re(){n.menuBtn.addEventListener("click",()=>{const e=n.mobileNav.hidden;n.mobileNav.hidden=!e,n.menuBtn.setAttribute("aria-expanded",String(e))}),n.mobileNav.querySelectorAll("a").forEach(e=>{e.addEventListener("click",()=>{n.mobileNav.hidden=!0,n.menuBtn.setAttribute("aria-expanded","false")})})}function E(e){if(!document.querySelector(".guide-tabs"))return;document.querySelectorAll("[data-guide]").forEach(a=>{const s=a.dataset.guide===e;a.classList.toggle("is-active",s),a.setAttribute("aria-selected",String(s))}),document.querySelectorAll(".guide-panel").forEach(a=>{const s=a.id===`guide-${e}`;a.classList.toggle("is-active",s),a.hidden=!s})}function de(){document.querySelectorAll("[data-guide]").forEach(s=>{s.addEventListener("click",()=>E(s.dataset.guide))});const o=()=>{location.hash==="#aftercare"&&E("after"),location.hash==="#first-visit"&&E("prep")};o(),window.addEventListener("hashchange",o);const a=JSON.parse(localStorage.getItem(k)||"{}");document.querySelectorAll("[data-checklist]").forEach(s=>{const i=s.dataset.checklist,r=[...s.querySelectorAll("input[type=checkbox]")];r.forEach((d,u)=>{var l;d.checked=!!((l=a[i])!=null&&l[u]),d.addEventListener("change",()=>{const m=JSON.parse(localStorage.getItem(k)||"{}");m[i]=r.map(b=>b.checked),localStorage.setItem(k,JSON.stringify(m))})})})}function le(){document.querySelectorAll("[data-wa-default]").forEach(e=>{e.href=L(N),e.target="_blank",e.rel="noreferrer"}),document.querySelectorAll("[data-wa-soignee]").forEach(e=>{e.href=L(Y),e.target="_blank",e.rel="noreferrer"})}function ce(){document.querySelectorAll("[data-open-session]").forEach(e=>{e.addEventListener("click",()=>T(1))}),n.closeSession.addEventListener("click",S),n.drawerBackdrop.addEventListener("click",S),document.addEventListener("keydown",e=>{e.key==="Escape"&&S()}),n.filterRow.addEventListener("click",e=>{const o=e.target.closest("[data-category]");o&&(t.category=o.dataset.category,F(),w())}),n.treatmentGrid.addEventListener("click",e=>{const o=e.target.closest("[data-book]");if(o){t.selected.includes(o.dataset.book)||(t.selected=[...t.selected,o.dataset.book]),p(),G(),w(),T(2);return}const a=e.target.closest("[data-toggle]");a&&v(a.dataset.toggle)}),n.bookingFilterRow.addEventListener("click",e=>{const o=e.target.closest("[data-booking-category]");o&&(t.bookingCategory=o.dataset.bookingCategory,O(),P())}),n.bookingTreatmentList.addEventListener("click",e=>{const o=e.target.closest("[data-toggle]");o&&v(o.dataset.toggle)}),n.sessionList.addEventListener("click",e=>{const o=e.target.closest("[data-remove]");o&&v(o.dataset.remove)}),n.dayRow.addEventListener("click",e=>{const o=e.target.closest("[data-day]");o&&(t.day=o.dataset.day,t.slot&&!y(t.day,t.slot)&&(t.slot=""),H(),B(),p())}),n.slotGroups.addEventListener("click",e=>{const o=e.target.closest("[data-slot]");!o||o.disabled||(t.slot=o.dataset.slot,B(),p())}),n.fillDemoDetails.addEventListener("click",()=>{t.details={...V},j(),n.formError.hidden=!0,p()}),n.bookingNext.addEventListener("click",ae),n.bookingBack.addEventListener("click",ie),n.confirmationCard.addEventListener("click",e=>{if(e.target.closest("[data-reschedule]")){t.step=2,c();return}if(e.target.closest("[data-cancel-booking]")){t.booking&&(t.booking.status="cancelled"),c();return}e.target.closest("[data-new-booking]")&&(t.booking=null,t.selected=[],t.slot="",t.step=1,c())})}K();t.day||(t.day=g[0].iso);se();re();de();le();ce();c();
 
 </script>
   </head>
@@ -1411,25 +1604,18 @@ html.welcome-pending .hero-copy .eyebrow,html.welcome-pending .hero-copy h1,html
           <p class="chapter-label" aria-hidden="true"><span class="cl-num">04</span><span class="cl-sep">/</span><span class="cl-total">06</span><span class="cl-dot">·</span><span class="cl-name">First-Timer Guide</span></p>
           <div class="section-head">
             <p class="eyebrow">First-timer guide</p>
-            <h2>Arrive prepared. Leave clear on aftercare.</h2>
-            <p>A phone-friendly checklist for the day of your appointment and the 48 hours after.</p>
+            <h2>Your first visit, made easy.</h2>
+            <p>A few simple things to know before and after your appointment.</p>
           </div>
 
-          <div class="guide-tabs" role="tablist" aria-label="First visit guides">
-            <button class="guide-tab is-active" type="button" role="tab" aria-selected="true" data-guide="prep">Before you arrive</button>
-            <button class="guide-tab" type="button" role="tab" aria-selected="false" data-guide="after">48-hour aftercare</button>
-            <button class="guide-tab" type="button" role="tab" aria-selected="false" data-guide="faq">First-timer FAQ</button>
-          </div>
-
-          <div class="guide-panel is-active" id="guide-prep" role="tabpanel">
-            <p class="guide-intro">Three simple steps make waxing more effective and more comfortable.</p>
+          <div class="guide-panel is-active" id="guide-prep" role="group" aria-label="Before you arrive">
             <ul class="check-list" data-checklist="prep">
               <li>
                 <label>
                   <input type="checkbox" />
                   <span>
                     <strong>Shower beforehand</strong>
-                    Clean skin is the best starting point, especially for body or intimate treatments.
+                    Start with clean skin, especially for intimate waxing.
                   </span>
                 </label>
               </li>
@@ -1437,8 +1623,8 @@ html.welcome-pending .hero-copy .eyebrow,html.welcome-pending .hero-copy h1,html
                 <label>
                   <input type="checkbox" />
                   <span>
-                    <strong>Skip heavy moisturisers and oils on the day</strong>
-                    Oils and rich creams can stop the wax gripping properly.
+                    <strong>Skip heavy moisturisers and oils</strong>
+                    On the day, these can stop wax gripping properly.
                   </span>
                 </label>
               </li>
@@ -1447,86 +1633,41 @@ html.welcome-pending .hero-copy .eyebrow,html.welcome-pending .hero-copy h1,html
                   <input type="checkbox" />
                   <span>
                     <strong>Leave hair at least 0.5cm long</strong>
-                    Don’t shave, trim or use hair-removal cream for at least 3 weeks before your appointment. If you are unsure, ask before you come in.
+                    No shaving, trimming or hair-removal cream for at least 3 weeks before. Ask if unsure.
                   </span>
                 </label>
               </li>
             </ul>
           </div>
 
-          <div class="guide-panel" id="guide-after" role="tabpanel" hidden>
-            <p class="guide-intro">
-              Slight soreness, small bumps and redness can be normal, especially after a first wax, and usually settle within 24–48 hours.
-              Keep the area clean and avoid heat and friction.
-            </p>
-            <div class="aftercare-cols">
-              <div>
-                <h3>For 48 hours, avoid</h3>
-                <ul class="check-list" data-checklist="avoid">
-                  <li><label><input type="checkbox" /><span>Hot baths, hot showers and saunas — cool or lukewarm water only</span></label></li>
-                  <li><label><input type="checkbox" /><span>Gym, swimming, sport and other vigorous exercise</span></label></li>
-                  <li><label><input type="checkbox" /><span>Tanning, sunbeds and fake tan</span></label></li>
-                  <li><label><input type="checkbox" /><span>Deodorants, body sprays and perfumed lotions on waxed areas</span></label></li>
-                  <li><label><input type="checkbox" /><span>Scratching or scrubbing the treated skin</span></label></li>
-                  <li><label><input type="checkbox" /><span>Sexual activity after intimate waxing</span></label></li>
-                </ul>
-              </div>
-              <div>
-                <h3>Do</h3>
-                <ul class="check-list" data-checklist="do">
-                  <li><label><input type="checkbox" /><span>Wear loose, clean clothes</span></label></li>
-                  <li><label><input type="checkbox" /><span>Use clean towels and bedding</span></label></li>
-                  <li><label><input type="checkbox" /><span>Apply antiseptic cream regularly for the next few days, washing hands first</span></label></li>
-                  <li><label><input type="checkbox" /><span>Use sunblock on exposed waxed skin before going outside</span></label></li>
-                  <li><label><input type="checkbox" /><span>After a few days, exfoliate gently up to 3 times a week</span></label></li>
-                  <li><label><input type="checkbox" /><span>Moisturise daily so new hair can grow through cleanly</span></label></li>
-                  <li><label><input type="checkbox" /><span>Book every 4–6 weeks for the best ongoing result</span></label></li>
-                </ul>
-              </div>
-            </div>
-            <p class="guide-note">
-              Hair needs to be at least ½ cm long to wax, so avoid shaving, tweezing or hair-removal creams between appointments.
-              Early regrowth can appear after a week or so while hair cycles settle.
-            </p>
+          <div class="guide-panel is-active" id="guide-after" role="group" aria-labelledby="after-visit-title">
+            <h3 id="after-visit-title">After your visit</h3>
+            <ul class="after-list">
+              <li>Slight soreness, bumps and redness can be normal and usually settle within 24–48 hours.</li>
+              <li>For 48 hours, keep clean; avoid heat, exercise and friction.</li>
+              <li>Wear loose, clean clothes; use antiseptic cream and sunblock.</li>
+              <li>Moisturise daily; exfoliate gently after a few days.</li>
+            </ul>
           </div>
 
-          <div class="guide-panel" id="guide-faq" role="tabpanel" hidden>
+          <div class="guide-panel is-active" id="guide-faq" role="group" aria-labelledby="faq-title">
+            <h3 id="faq-title">Common questions</h3>
             <div class="faq-list" id="faqList">
               <details>
                 <summary>How private is the studio?</summary>
-                <p>
-                  Dapper Solutions is inside a private multi-purpose business complex at 3 Victoria Mews.
-                  You do not walk through a female salon or visit someone’s home. The reason for your appointment stays between you and the studio.
-                </p>
+                <p>The studio is inside a private multi-purpose business complex at 3 Victoria Mews. You do not walk through a female salon or visit someone’s home, and the reason for your appointment stays between you and the studio.</p>
               </details>
               <details>
                 <summary>Does waxing hurt?</summary>
-                <p>
-                  It depends on the area, your comfort and whether it is your first time. Most clients describe short, manageable discomfort rather than anything extreme.
-                  Sensitive areas can feel sharper, and regular appointments often become easier as hair grows back finer. An experienced male therapist keeps the treatment calm and efficient.
-                </p>
+                <p>It depends on the area, your comfort and whether it is your first time. Most clients describe short, manageable discomfort. Sensitive areas can feel sharper, and regular appointments often become easier as hair grows back finer.</p>
               </details>
               <details>
                 <summary>Should I wax or choose clipper grooming?</summary>
-                <p>
-                  Waxing removes hair from the root for a smooth, fuzz-free finish that lasts longer than shaving.
-                  Clipper grooming is the choice if you want a neat, tidy result without waxing, including those harder-to-reach areas.
-                  Some clients combine both — for example the popular back, shoulder and neck wax with upper body grooming.
-                </p>
-              </details>
-              <details>
-                <summary>Is there an age requirement?</summary>
-                <p>
-                  Yes. You must be 18 or over to have a treatment in the Dapper studio, and the studio may ask for ID.
-                </p>
+                <p>Waxing removes hair from the root for a longer-lasting smooth finish. Clipper grooming gives a neat, tidy result without waxing. Some clients combine both.</p>
               </details>
               <details>
                 <summary>Can I reschedule easily?</summary>
-                <p>
-                  Yes. Appointments can be amended up to 24 hours in advance, online or by telephone.
-                  Cancellations with more than 48 hours’ notice receive a full refund of the deposit.
-                  If a time on the diary does not suit, message the studio and they will do their best to help.
-                </p>
+                <p>Yes. Appointments can be amended up to 24 hours in advance, online or by telephone. Cancellations with more than 48 hours’ notice receive a full refund of the deposit.</p>
               </details>
             </div>
           </div>
@@ -1958,7 +2099,7 @@ html.welcome-pending .hero-copy .eyebrow,html.welcome-pending .hero-copy h1,html
         li.classList.toggle("is-done", !!c);
         li.classList.toggle("is-reached", !!c || i <= furthest + 1);
       });
-      prog.innerHTML = "Preparation <b>" + done + " / " + items.length + "</b> steps checked";
+      prog.innerHTML = "<span class=\"prep-title\">Before you arrive</span><span class=\"prep-count\"><b>" + done + " / " + items.length + "</b> checked</span>";
     };
     prep.addEventListener("change", updatePrep);
     // existing app restores checkbox state on init; run after it
@@ -2144,6 +2285,8 @@ html.welcome-pending .hero-copy .eyebrow,html.welcome-pending .hero-copy h1,html
     if (fv) {
       var gt = fv.querySelector(".guide-tabs"); if (gt) mark([gt], 0);
       var gp = fv.querySelector("#guide-prep"); if (gp) mark([gp], 1);
+      var ga = fv.querySelector("#guide-after"); if (ga) mark([ga], 2);
+      var gf = fv.querySelector("#guide-faq"); if (gf) mark([gf], 3);
     }
     mark(Array.prototype.slice.call(document.querySelectorAll(".soignee-card > *")), 0);
     mark(Array.prototype.slice.call(document.querySelectorAll("#visit .visit-grid > *")), 0);
